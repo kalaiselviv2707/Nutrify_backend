@@ -1,7 +1,7 @@
 const bcrypt = require('bcrypt');
 const jwt = require('jsonwebtoken');
 const userModel = require('../models/userSchema');
-const middleware = require('../middleware/authMiddleware');
+const middleware = require('../middleware/authmiddleware');
 
 
 const Register = (req,res)=>{

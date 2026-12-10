@@ -13,7 +13,7 @@ const rateLimit = require('../middleware/rateLimiter');
 const {
     middleware,
     adminMiddleware
-} = require('../middleware/authMiddleware');
+} = require('../middleware/authmiddleware');
 
 // Existing routes
 router.post("/login", rateLimit, Login);
