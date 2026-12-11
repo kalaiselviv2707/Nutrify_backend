@@ -1,7 +1,7 @@
 
 const API_BASE_URL = (
     import.meta.env.VITE_API_URL ||
-    "http://localhost:6427"
+    ""
 ).replace(/\/+$/, "");
 
 const REQUEST_TIMEOUT_MS = 15000;
