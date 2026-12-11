@@ -4,7 +4,7 @@ const router = express.Router();
 
 const {AddFoodTrack, MyTrack, MyTrackDate} = require('../controllers/trackControllers');
 
-const { middleware } = require('../middleware/Authmiddleware');
+const { middleware, adminMiddleware } = require('../middleware/Authmiddleware');
 
 router.post("/addFoodTrack", middleware, AddFoodTrack);
 
