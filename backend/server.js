@@ -14,7 +14,7 @@ const connectDb = require('./config/db');
 app.use(express.static(path.join(__dirname, '../frontend-new/dist')));
 
 // Catch-all route so React client-side routing works on refresh
-app.get('*', (req, res) => {
+app.get('*splat', (req, res) => {
   res.sendFile(path.join(__dirname, '../frontend-new/dist', 'index.html'));
 });
 
