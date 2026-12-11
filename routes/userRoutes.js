@@ -4,7 +4,7 @@ const router = express.Router()
 
 const{Login,Register,User} = require('../controllers/userControllers');
 const rateLimit = require('../middleware/rateLimiter');
-const { middleware, adminMiddleware } = require('../middleware/authMiddleware');
+const { middleware, adminMiddleware } = require('../middleware/Authmiddleware');
 
 router.post("/login",rateLimit,Login)
 router.post("/Register",rateLimit,Register)
